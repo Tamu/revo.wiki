@@ -1,6 +1,6 @@
 La liste est non exhaustive, merci d'avance pour vos sujétions et questions.
 
-## `#BL : Bloc
+## `#BL` : Bloc
 Insertion et modification des propriétés de blocs.
 
 - `Nom du bloc` : le 1er paramètre est obligatoire (possibilité d'utiliser un jocker avec * )
