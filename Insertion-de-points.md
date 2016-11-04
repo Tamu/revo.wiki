@@ -1,6 +1,7 @@
 Avec l'outil Insertion de points, il est possible d'insérer facilement dans votre dessin tous les points cadastraux ainsi que du cadastre souterrain. 
 
 **Dans le Ruban REVO**
+
 ![Revo plugin](images/nouvpts.png)
  
 
