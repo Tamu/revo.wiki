@@ -20,6 +20,7 @@ Pour faciliter la configuration de REVO, il est préférable d'utiliser les mêm
 Les options de REVO sont accessible dans le ruban REVO, groupe de fonctions Options via la flèche en bas à droite (ou la commande REVOOPTIONS).
 
 Le bouton **Créer un espace partagé** permet de mettre en place automatique un dossier partagé sur le réseau.
+
 ![Revo plugin](wiki/images/options.png)
 
 Il est important que chaque utilisateur sélectionne au moment du 1er login le fichier de configuration partagé (exemple: X:\AutoCADshared\revo-shared.xml).
@@ -38,13 +39,13 @@ Dans les options d'AutoCAD, il est nécessaire d'adapter les chemins des différ
 1. Chemin de recherche des fichiers de support de l'imprimante:
 - Actions `X:\AutoCADshared\Actions`
 2. Chemin de recherche des fichiers de support de l'imprimante:
-- Printer `X:\AutoCADshared\PlottersXXX`
-- Printer description `X:\AutoCADshared\PlottersXXX\PMP Files`
+- Printer `X:\AutoCADshared\Plotters`
+- Printer description `X:\AutoCADshared\Plotters\PMP Files`
 - Plot Styles `X:\AutoCADshared\Plot Styles`
 3. Paramètres du gabarit:
 - Template `X:\AutoCADshared\Template`
 4. Palettes d'outils:
-ToolPalette `X:\AutoCADshared\Support\ToolPaletteXXX`
+ToolPalette `X:\AutoCADshared\Support\ToolPalette`
 
 
 Tous les autres paramètres restent pointés dans le profil de l'utilisateur.
