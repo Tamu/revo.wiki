@@ -2,7 +2,10 @@ L'importation et l'exportation des points peuvent être configurées dans le fic
 
 Le traitement de l'altitude varie selon l'option d'importation (3D ou 2D), voir les remarques de la fonction de plan Topographique.
 
+
 ## La codifications par défaut de REVO
+[Télécharger la liste aux formats Excel](../raw/master/install/example/codes_natures.zip)
+
 
 ### Domaine : Mensuration
 - 11	PFP3 : Borne
