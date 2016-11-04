@@ -88,7 +88,8 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 
 - `Nom`  1er paramètre obligatoire (attention à la case)
 - `Type`  2ème paramètre obligatoire (Acad / MySQL / http / DataReader / XLS) 
-- `Acad` 
+
+### `Acad` 
 - `ToDay`  "le d MMM yyyy"
 - `Val`  Entrée une valeur dans l'action ou ajouter une saisie manuelle (ajouter le `>`  ou  `>>NUM*` sélection objets avec filtre attr. pour les bloc uniquement ou `>>>` saisie coord.)
 - `Rotation`  0-360 (en fonction de l'unité du dessin)
