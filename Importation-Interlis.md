@@ -10,6 +10,7 @@ La fonction d'importation de donnée Interlis inclut les formats Interlis (itf V
  
 
 
+
 Remarques :
 
 - Les formats peuvent être personalisées via le fichier de configuration (Shared\format.xml)
