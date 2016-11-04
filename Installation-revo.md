@@ -9,3 +9,8 @@ REVO est un plugin AutoCAD, il s'agit donc d'un programme fonctionnant à l'int�
 Dans les options du plugin vous avez la possibilité de configurer un espace partagé.
 
 Exemple :   X:\AutoCADshared\revo-shared.xml   (il est nécessaire d'avoir crée un environnement partagé auparavant: [plus d'info](environnement-partage))
+
+## Configuration AutoCAD
+Pour éviter de déverrouiller la fonction de création du model Interlis, AutoCAD doit autoriser les fenêtres/dessins multiples (commande : SDI = 0).
+
+Le mode Ruban, n'est pas obligatoire mais favorise l'apprentissage et garantie les meilleures habitudes pour les futures fonctions.
