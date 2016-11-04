@@ -5,6 +5,7 @@ REVO offre deux possibilités pour la remise à l'échelle des textes et symbole
 ### 1) Echelle appliqué dans l'espace objet (par défault)
 - Avantange : fonction simple , fichiers DWG léger, ne nécessite pas de connaissance avancé d'AutoCAD
 - Désavantage : Une seul échelle par plan (toute les présentations utilise la même échelle)
+
 ### 2) Mode annotatif (fonction AutoCAD)
 - Avantange : permet d'avoir une échelle différente par fenêtre de présentation
 - Désavantage : fichier DWG plus gros (double ou triple de volume), nécessite de connaitre les notions de l'échelle annotative d'AutoCAD.
