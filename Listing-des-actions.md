@@ -90,6 +90,6 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 - `Type`  2ème paramètre obligatoire (Acad / MySQL / http / DataReader / XLS) 
 - `Acad` 
 
-- `ToDay`  "le d MMM yyyy" (+ d'info)
+- `ToDay`  "le d MMM yyyy" ([+ d'info](https://msdn.microsoft.com/fr-fr/library/73ctwf33(VS.90).aspx))
 - `Val`  Entrée une valeur dans l'action ou ajouter une saisie manuelle (ajouter le `>`  ou  `>>NUM*` sélection objets avec filtre attr. pour les bloc uniquement ou `>>>` saisie coord.)
 - `Rotation`  0-360 (en fonction de l'unité du dessin)
