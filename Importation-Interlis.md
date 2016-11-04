@@ -2,11 +2,13 @@ La fonction d'importation de donnée Interlis inclut les formats Interlis (itf V
 
  
 
-**Dans le Ruban REVO**  ![Revo plugin](images/revo-import-interlis.png)
+**Dans le Ruban REVO**  
+![Revo plugin](images/revo-import-interlis.png)
  
 1. Sélectionne un fichier ainsi qu'un type (Interlis, PTP, etc) 
 2. Les éléments sont importer dans le fichier courant
  
+
 
 Remarques :
 
