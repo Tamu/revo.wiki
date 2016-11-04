@@ -1,6 +1,6 @@
 [Documentation Revo](../wiki)
 ###Installation
-1. [Installation de REVO](installation-revo)
+1. [Installation de REVO](Installation-plugin-Revo)
 2. [Environnement partagé](environnement-partage)
 3. [Configuration des fichiers partagés](configuration-partage)
 
