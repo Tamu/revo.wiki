@@ -4,10 +4,10 @@
 2. [Environnement partagé](Environnement-partagé)
 
 ### Développeur
-1. [Participer aux développements](development)
+1. [Participer aux développements](Participer-aux-développements)
 
 ### Manuel technique VD
-1. [Projet Interlis](projet-interlis)
+1. [Projet Interlis](Projet-Interlis)
 2. [Importation Interlis](importation)
 3. [Import/export de points](point)
 4. [Insertion de nouveaux points](insertion-point)
