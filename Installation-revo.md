@@ -8,4 +8,4 @@ REVO est un plugin AutoCAD, il s'agit donc d'un programme fonctionnant à l'int�
 ## Configuration de REVO avec un espace partagé
 Dans les options du plugin vous avez la possibilité de configurer un espace partagé.
 
-Exemple :   X:\AutoCADshared\revo-shared.xml   (il est nécessaire d'avoir crée un environnement partagé auparavant: [plus d'info](environnement-partage)
+Exemple :   X:\AutoCADshared\revo-shared.xml   (il est nécessaire d'avoir crée un environnement partagé auparavant: [plus d'info](environnement-partage))
