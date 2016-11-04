@@ -1,4 +1,4 @@
-[Documentation Revo]()
+[Documentation Revo](wiki)
 ###Installation
 1. [Installation de REVO](installation-revo)
 2. [Environnement partagé](environnement-partage)
