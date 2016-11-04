@@ -25,7 +25,9 @@ Le gabarit du rapport est au format HTML, il est possible de le modifier directe
 Dans le code HTML, il est possible d'inclure des variables :
 
 `[ [User] ]  : Nom de l'utilisateur`
+
 `[ [Date] ]  : Date du jour`
+
 `[ [Hour] ]  : Heure`
 
 (Mettre le nom des variables avec les crochets mais sans espaces)
