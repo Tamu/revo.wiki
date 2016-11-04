@@ -4,7 +4,7 @@ L'action Hachure (#HA) est donc personalisable directement dans le flux d'action
 
 Par défault, 6 flux d'hachures (*.csv)  sont intégré à l'installation de REVO.
 
-***Dans le Ruban REVO***
+**Dans le Ruban REVO**
 
 1. Sélectionne dans le listing des Flux REVO l'action hachure souhaitée (exemple : Hach. plan couleur complet)
 
