@@ -21,7 +21,7 @@ Les options de REVO sont accessible dans le ruban REVO, groupe de fonctions Opti
 
 Le bouton **Créer un espace partagé** permet de mettre en place automatique un dossier partagé sur le réseau.
 
-![Revo plugin](wiki/images/options.png)
+![Revo plugin](images/options.png)
 
 Il est important que chaque utilisateur sélectionne au moment du 1er login le fichier de configuration partagé (exemple: X:\AutoCADshared\revo-shared.xml).
 
