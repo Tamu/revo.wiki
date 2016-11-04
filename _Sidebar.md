@@ -2,7 +2,6 @@
 ###Installation
 1. [Installation de REVO](Installation-plugin-Revo)
 2. [Environnement partagé](Environnement-partagé)
-3. [Configuration des fichiers partagés](configuration-partage)
 
 ### Développeur
 1. [Participer aux développements](development)
