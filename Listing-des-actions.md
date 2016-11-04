@@ -18,7 +18,7 @@ Insertion et modification des propriétés de blocs.
 - `PaperOrientation`  1 / 0 (activé/désactivé)
 - `!nomAttribut`  contenu de l'attribut  ("!"`  obligatoire pour définir les attributs)
 
-**Exemple spécifique de la commande` **
+**Exemple spécifique de la commande**
 
 `#BL;>X:\Dossier1\Dossier2\Library\;`
 
@@ -49,13 +49,13 @@ Création et modifification des propriétés de calques (Layer).
 - `Lock`  1 / 0 (verrouiller/déverrouiller)
 - `TrueColor`  1-255 / R,V,B
 - `Linetype`  Nom du type de ligne
-- `Lineweight = 0.00/ByLayer/ByBlock/ByDefault (largeur du type de ligne)
+- `Lineweight`  0.00/ByLayer/ByBlock/ByDefault (largeur du type de ligne)
 - `Plottable`  1 / 0 (tracer/pas tracer)
 - `Filter`  Créer ou supprimer des filtres de calques
    créer un filtre de propriété `>NomFiltre`
    créer un filtre de groupe `NomFiltre`
    supprimer un filtre `<NomFiltre`
-   (pour ajouter plusieurs calques dans le filtre, ajoutez-les dans la propriété Nom séparés par le caractère | )
+   (pour ajouter plusieurs calques dans le filtre, ajoutez-les dans la propriété Nom séparés par le caractère `|` )
  
 
 ## `#PS`  Espace papier (Présentation)
@@ -89,7 +89,8 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 - `Nom`  1er paramètre obligatoire (attention à la case)
 - `Type`  2ème paramètre obligatoire (Acad / MySQL / http / DataReader / XLS) 
 - `Acad` 
-
-- `ToDay`  "le d MMM yyyy" ([+ d'info](https://msdn.microsoft.com/fr-fr/library/73ctwf33(VS.90).aspx))
+- `ToDay`  "le d MMM yyyy"
 - `Val`  Entrée une valeur dans l'action ou ajouter une saisie manuelle (ajouter le `>`  ou  `>>NUM*` sélection objets avec filtre attr. pour les bloc uniquement ou `>>>` saisie coord.)
 - `Rotation`  0-360 (en fonction de l'unité du dessin)
+
+ [Plus d'information concernant le format des dates](https://msdn.microsoft.com/fr-fr/library/73ctwf33(VS.90).aspx)
