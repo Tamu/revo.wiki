@@ -12,7 +12,7 @@ Ce module permet d'insérer toutes les écritures et symboles présents sur un p
 
 ![Revo plugin](images/Insertion-textes-symboles.png)
 
-## Modification d'objet existant :
+### Modification d'objet existant :
 Pour éditer un objet existant dans le dessin, double cliquer directement sur l'objet pour afficher la palette.
 
 **Remarque :**
