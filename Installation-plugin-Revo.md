@@ -5,6 +5,8 @@ REVO est un plugin AutoCAD, il s'agit donc d'un programme fonctionnant à l'int�
 2. Décompresser et placer le dans le dossier Plugin D'AutoCAD `C:\Program Files\Autodesk\ApplicationPlugins `ou `%appdata%\Autodesk\ApplicationPlugins`
 3. Lancer AutoCAD, si nécessaire charger le menu avec REVOMENU
 
+Sécurité : Voir ci-dessous pour l'activation de la DLL dans Windows
+
 ## Configuration de REVO avec un espace partagé
 Dans les options du plugin vous avez la possibilité de configurer un espace partagé.
 
@@ -14,3 +16,7 @@ Exemple :   X:\AutoCADshared\revo-shared.xml   (il est nécessaire d'avoir crée
 Pour éviter de déverrouiller la fonction de création du model Interlis, AutoCAD doit autoriser les fenêtres/dessins multiples (commande : SDI = 0).
 
 Le mode Ruban, n'est pas obligatoire mais favorise l'apprentissage et garantie les meilleures habitudes pour les futures fonctions.
+
+## Sécurité : Débloquer et valider le plugin
+Si aucun, menu ne se charge après lancement de la fonction REVOMENU dans AutoCAD. Contrôler que la DLL soit débloqué :
+`Autodesk\ApplicationPlugins\REVO.bundle\Contents\Windows-x64\plugin00.dll` 
