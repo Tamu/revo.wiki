@@ -22,4 +22,4 @@ Si aucun, menu ne se charge après lancement de la fonction REVOMENU dans AutoCA
 `Autodesk\ApplicationPlugins\REVO.bundle\Contents\Windows-x64\plugin00.dll` 
 
 Cliquer sur le bouton droite du fichier DLL puis Propriétés
-![Revo plugin](images/secu-win.png)
+![Revo plugin](images/secu-win10.png)
