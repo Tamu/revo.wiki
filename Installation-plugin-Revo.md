@@ -20,4 +20,6 @@ Le mode Ruban, n'est pas obligatoire mais favorise l'apprentissage et garantie l
 ## Sécurité : Débloquer et valider le plugin
 Si aucun, menu ne se charge après lancement de la fonction REVOMENU dans AutoCAD. Contrôler que la DLL soit débloqué :
 `Autodesk\ApplicationPlugins\REVO.bundle\Contents\Windows-x64\plugin00.dll` 
+
+Cliquer sur le bouton droite du fichier DLL puis Propriétés
 ![Revo plugin](images/secu-win.png)
