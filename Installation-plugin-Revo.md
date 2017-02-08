@@ -2,10 +2,20 @@ REVO est un plugin AutoCAD, il s'agit donc d'un programme fonctionnant à l'int�
 
 ## Procédure d'installation:
 1. Télécharger l'installateur [REVO.bundle.zip le dossier Install](../raw/master/install/REVO.bundle.zip)
-2. Décompresser et placer le dans le dossier Plugin D'AutoCAD `C:\Program Files\Autodesk\ApplicationPlugins `ou `%appdata%\Autodesk\ApplicationPlugins`
+2. Décompresser et placer le dans le dossier Plugin D'AutoCAD :
+2.1 Installation général : `C:\Program Files\Autodesk\ApplicationPlugins`
+2.2 Installation pour l'utilisateur : `%appdata%\Autodesk\ApplicationPlugins`
 3. Lancer AutoCAD, si nécessaire charger le menu avec REVOMENU
 
 Sécurité : Voir ci-dessous pour l'activation de la DLL dans Windows
+
+## Mise à jour d'une installation existante:
+1. Supprimer l'ancien dossier `C:\Users\%user%\AppData\Roaming\Revo`
+2. Télécharger l'installateur [REVO.bundle.zip le dossier Install](../raw/master/install/REVO.bundle.zip)
+3. Décompresser et remplacer le dossier Plugin D'AutoCAD :
+3.1 installation général : `C:\Program Files\Autodesk\ApplicationPlugins\REVO.bundle `
+3.2 installation uniquement pour l'utilisateur courant : `%appdata%\Autodesk\ApplicationPlugins\REVO.bundle`
+4. Lancer AutoCAD, si nécessaire charger le menu avec `REVOMENU`
 
 ## Configuration de REVO avec un espace partagé
 Dans les options du plugin vous avez la possibilité de configurer un espace partagé.
