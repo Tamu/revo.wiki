@@ -17,6 +17,8 @@ Sécurité : Voir ci-dessous pour l'activation de la DLL dans Windows
   ou installation uniquement pour l'utilisateur courant : `%appdata%\Autodesk\ApplicationPlugins\REVO.bundle`
 4. Lancer AutoCAD, si nécessaire charger le menu avec `REVOMENU`
 
+Sécurité : Voir ci-dessous pour l'activation de la DLL dans Windows
+
 ## Configuration de REVO avec un espace partagé
 Dans les options du plugin vous avez la possibilité de configurer un espace partagé.
 
