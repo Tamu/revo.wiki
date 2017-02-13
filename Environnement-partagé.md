@@ -29,7 +29,7 @@ Il est important que chaque utilisateur sélectionne au moment du 1er login le f
 ### Configuration manuel :
 
 1. Editer le fichier XML (pour chaque utilisateur) :  `%appdata%\revo\revo-perso.xml`
-2. Ajouter la ligne (sous "<revo><config>") : 
+2. Ajouter la ligne (sous `<revo><config>`) : 
      `<cloudconfig>X:\AutoCADshared\revo-shared.xml</cloudconfig>`
 3. Enregistrer et fermer le fichier XML
 
