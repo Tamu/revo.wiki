@@ -1,4 +1,4 @@
-La liste est non exhaustive, merci d'avance pour vos sujétions et questions.
+La liste est non exhaustive, merci d'avance pour vos suggestions et questions.
 
 ## `#BL`  Bloc
 Insertion et modification des propriétés de blocs.
