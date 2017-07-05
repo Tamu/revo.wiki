@@ -1,5 +1,5 @@
 
-# Configurer l'environnement de script REVO
+## Configurer l'environnement de script REVO
 
 Pour faciliter l'édition de flux REVO, il recommander d'utiliser un éditeur de code du type 
 [Notepad++](https://notepad-plus-plus.org/) (gratuit)
@@ -10,6 +10,5 @@ Le fichier à importer se trouve dans `revo/Commun/language-color/` (branch : De
 - Ultraedit : `REVO.uew`
 
 
-# Configurer l'environnement de script REVO
-
+## Configurer l'environnement de développement du plugin REVO (Visual Studio)
 Contenu à suivre ...
