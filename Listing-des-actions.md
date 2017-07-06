@@ -31,8 +31,8 @@ Création des hachures à l'intérieur d'objets surfaciques
 
 - `Filtre calques`  recherche des objets surfaciques, le 1er paramètre est obligatoire
 - `TrueColor`  1-255 / R,V,B / ByLayer / ByBlock
-- `Layer`  Calque de desstination de hachures
-    Effacer et mettre à jour les hachures `>CalqueHach`  (défault : calque courant)
+- `Layer`  Calque de destination de hachures 1
+    Effacer et mettre à jour les hachures `<CalqueHach`  (défault : calque courant)
 - `StyleName`  NomDuStyle
 - `ScaleFactor`  Echelle de la hachure
 
