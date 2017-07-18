@@ -1,7 +1,7 @@
 REVO est un plugin AutoCAD, il s'agit donc d'un programme fonctionnant à l'intérieur d'AutoCAD. L'installation du plugin REVO est automatisée via l'installateur qui dans un premier temps copie le programme et dans un deuxième active ce plugin au démarrage d'AutoCAD.
 
 ## Procédure d'installation:
-1. Télécharger l'installateur [REVO.bundle.zip le dossier Install](../raw/master/install/REVO.bundle.zip)
+1. Télécharger l'installateur [REVO.bundle dans le dossier Install](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Tamu/revo/tree/master/install/REVO.bundle)
 2. Décompresser et placer le dans le dossier Plugin D'AutoCAD :
  installation général : `C:\Program Files\Autodesk\ApplicationPlugins`
  ou installation pour l'utilisateur : `%appdata%\Autodesk\ApplicationPlugins`
