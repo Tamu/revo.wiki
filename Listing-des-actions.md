@@ -26,6 +26,8 @@ Insertion et modification des propriétés de blocs.
 
 
 
+***
+
 
 
 ## `#HA`  Hachure
@@ -39,6 +41,7 @@ Création des hachures à l'intérieur d'objets surfaciques
 - `ScaleFactor`  Echelle de la hachure
 
 
+***
 
 
 ## `#LA`  Calque
@@ -62,6 +65,7 @@ Création et modification des propriétés de calques (Layer).
    (pour ajouter plusieurs calques dans le filtre, ajoutez-les dans la propriété Nom séparés par le caractère `|` )
  
 
+***
 
 
 ## `#PS`  Espace papier (Présentation)
@@ -74,6 +78,7 @@ Création et modification des paramètres des présentation AutoCAD.
 - `CTB`  Nom du CTB (Exemple`  "acad.ctb" ou "None" pour mettre Aucune)
 
 
+***
 
 
 ## `#STY`  Style de texte
@@ -85,6 +90,7 @@ Modification des styles de texte
 - `Height`  Hauteur
 
 
+***
 
 
 ## `#XREF`  Gestion des références externe (dwg, pdf, img)
@@ -94,6 +100,7 @@ Redéfinition des chemins des références externe
 - `Url`   modification en `#` absolus ou `@` relatif et remplacement de caractère (`C:/abc||Y:/xyz`)
 
 
+***
 
 
 ## `#Cmd`  Commande en ligne de commande (AutoCAD)
@@ -102,6 +109,7 @@ Commande classique AutoCAD qui peux être exécuté dans un flux (exemple: `rege
 - `Commande`   plusieurs commandes peuvent être ajoutées en les séparants par le car. `|`
 
 
+***
 
 
 ## `#Var`  Variable d'action
