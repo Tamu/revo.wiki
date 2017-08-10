@@ -93,8 +93,8 @@ Modification des styles de texte
 ***
 
 
-## `#XREF`  Gestion des références externe (dwg, pdf, img)
-Redéfinition des chemins des références externe
+## `#XREF`  Gestion des références externe
+Redéfinition des chemins des Xref (dwg, pdf, img)
 
 - `NomOriginal`  le 1er paramètre est obligatoire (nom affiché, possibilité d'utiliser un joker avec * )
 - `Url`   modification en `#` absolus ou `@` relatif et remplacement de caractère (`C:/abc||Y:/xyz`)
