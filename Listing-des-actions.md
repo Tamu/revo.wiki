@@ -3,10 +3,10 @@ La liste est non exhaustive, merci d'avance pour vos suggestions et questions.
 ## `#BL`  Bloc
 Insertion et modification des propriétés de blocs.
 
-- `Nom du bloc`  le 1er paramètre est obligatoire (possibilité d'utiliser un jocker avec * )
+- `Nom du bloc`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
    importer un bloc `>NomCalque`
    purger un bloc `<NomCalque`
-- `Space` = *Nom de l'espace papier*/ Current / Paper / Model (défault)
+- `Space` = *Nom de l'espace papier*/ Current / Paper / Model (défaut)
 - `XYZInsertionPoint` = 0,0,0
 - `?Rotation` = 0-360 (en fonction de l'unité du dessin)
 - `?XInsertionPoint`  val (si facteur unique Y et Z ne sont pas nécessaire)
@@ -32,15 +32,15 @@ Création des hachures à l'intérieur d'objets surfaciques
 - `Filtre calques`  recherche des objets surfaciques, le 1er paramètre est obligatoire
 - `TrueColor`  1-255 / R,V,B / ByLayer / ByBlock
 - `Layer`  Calque de destination de hachures 1
-    Effacer et mettre à jour les hachures `<CalqueHach`  (défault : calque courant)
+    Effacer et mettre à jour les hachures `<CalqueHach`  (défaut : calque courant)
 - `StyleName`  NomDuStyle
 - `ScaleFactor`  Echelle de la hachure
 
 
 ## `#LA`  Calque
-Création et modifification des propriétés de calques (Layer).
+Création et modification des propriétés de calques (Layer).
 
-- `Nom de calque`  le 1er paramètre est obligatoire (possibilité d'utiliser un jocker avec * )
+- `Nom de calque`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
    créer un nouveau calque :  `>NomCalque`
    supprimer un calque  `<NomCalque`
 - `Name`  Nouveau nom de calque (renommer le calque)
@@ -59,7 +59,7 @@ Création et modifification des propriétés de calques (Layer).
  
 
 ## `#PS`  Espace papier (Présentation)
-Création et modification des paramêtres des présentation AutoCAD.
+Création et modification des paramètres des présentation AutoCAD.
 
 - `NomPrésentation`  le 1er paramètre est obligatoire, ajouter devant le car. `>` pour importer une nouvelle présentation (possibilité d'utiliser le terme `current` )
 - `NouvNom`  Nom pour renommer une présentation
@@ -69,16 +69,23 @@ Création et modification des paramêtres des présentation AutoCAD.
 
 
 ## `#STY`  Style de texte
-Modifification des styles de texte
+Modification des styles de texte
 
-- `Filtre Style`  le 1er paramètre est obligatoire (possibilité d'utiliser un jocker avec * )
-- `Filtre Type`   Text / Cotation (le 2ème paramètre est obligatoire, possibilité d'utiliser un jocker avec * )
+- `Filtre Style`  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
+- `Filtre Type`   Text / Cotation (le 2ème paramètre est obligatoire, possibilité d'utiliser un joker avec * )
 - `Fonts`  Nom de la police
 - `Height`  Hauteur
 
 
+## `#XREF`  Gestion des références externe (dwg, pdf, img)
+Redéfinition des chemins des références externe
+
+- `NomOriginal`  le 1er paramètre est obligatoire (nom affiché, possibilité d'utiliser un joker avec * )
+- `Url`   modification en `#` absolus ou `@` relatif et remplacement de caractère (`C:/abc||Y:/xyz`)
+
+
 ## `#Cmd`  Commande en ligne de commande (AutoCAD)
-Commande classique AutoCAD qui peux être éxecuté dans un flux (exemple: `regen` )
+Commande classique AutoCAD qui peux être exécuté dans un flux (exemple: `regen` )
 
 - `Commande`   plusieurs commandes peuvent être ajoutées en les séparants par le car. `|`
 
