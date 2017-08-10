@@ -26,6 +26,8 @@ Insertion et modification des propriétés de blocs.
 
 
 
+
+
 ## `#HA`  Hachure
 Création des hachures à l'intérieur d'objets surfaciques
 
@@ -35,6 +37,8 @@ Création des hachures à l'intérieur d'objets surfaciques
     Effacer et mettre à jour les hachures `<CalqueHach`  (défaut : calque courant)
 - `StyleName`  NomDuStyle
 - `ScaleFactor`  Echelle de la hachure
+
+
 
 
 ## `#LA`  Calque
@@ -58,6 +62,8 @@ Création et modification des propriétés de calques (Layer).
    (pour ajouter plusieurs calques dans le filtre, ajoutez-les dans la propriété Nom séparés par le caractère `|` )
  
 
+
+
 ## `#PS`  Espace papier (Présentation)
 Création et modification des paramètres des présentation AutoCAD.
 
@@ -66,6 +72,8 @@ Création et modification des paramètres des présentation AutoCAD.
 - `Url`  chemin du fichier *.dwt
 - `PaperScale`  Echelle de la configuration du papier ( X mm / 1 unité dessin)
 - `CTB`  Nom du CTB (Exemple`  "acad.ctb" ou "None" pour mettre Aucune)
+
+
 
 
 ## `#STY`  Style de texte
@@ -77,11 +85,15 @@ Modification des styles de texte
 - `Height`  Hauteur
 
 
+
+
 ## `#XREF`  Gestion des références externe (dwg, pdf, img)
 Redéfinition des chemins des références externe
 
 - `NomOriginal`  le 1er paramètre est obligatoire (nom affiché, possibilité d'utiliser un joker avec * )
 - `Url`   modification en `#` absolus ou `@` relatif et remplacement de caractère (`C:/abc||Y:/xyz`)
+
+
 
 
 ## `#Cmd`  Commande en ligne de commande (AutoCAD)
@@ -90,11 +102,14 @@ Commande classique AutoCAD qui peux être exécuté dans un flux (exemple: `rege
 - `Commande`   plusieurs commandes peuvent être ajoutées en les séparants par le car. `|`
 
 
+
+
 ## `#Var`  Variable d'action
 Chargement de données externe et stockée dans une variable. (une variable peux être un listing)
 
 - `Nom`  1er paramètre obligatoire (attention à la case)
 - `Type`  2ème paramètre obligatoire (Acad / MySQL / http / DataReader / XLS) 
+
 
 ### `Acad` 
 - `ToDay`  "le d MMM yyyy"
