@@ -136,11 +136,11 @@ Modifications sur les objets AutoCAD
 
 - `Filtre Calque `  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
 - `Filtre Objet`    le 2ème paramètre est obligatoire ( `<` pour effacer les objets, possibilité d'utiliser un joker avec * )
-** AlignedDimension
-** Arc
-** ArcDimension
-** Attribute
-** BlockReference
+  * AlignedDimension
+  * Arc
+  * ArcDimension
+  * Attribute
+  * BlockReference
 ** Circle
 ** DBPoint
 ** DBText
