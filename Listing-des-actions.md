@@ -125,3 +125,52 @@ Chargement de données externe et stockée dans une variable. (une variable peux
 - `Rotation`  0-360 (en fonction de l'unité du dessin)
 
  [Plus d'information concernant le format des dates](https://msdn.microsoft.com/fr-fr/library/73ctwf33(VS.90).aspx)
+
+
+
+***
+
+
+## `#OBJ`  Traitement sur les objets
+Modifications sur les objets AutoCAD
+
+- `Filtre Calque `  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
+- `Filtre Objet`    le 2ème paramètre est obligatoire ( `<` pour effacer les objets, possibilité d'utiliser un joker avec * )
+* AlignedDimension
+* Arc
+* ArcDimension
+* Attribute
+* BlockReference
+* Circle
+* DBPoint
+* DBText
+* DiametricDimension
+* Ellipse
+* Hatch
+* Helix
+* LineAngularDimension2
+* Line
+* MText
+* Polyline3d
+* Polyline2d
+* Polyline
+* RadialDimension
+* Ray
+* RotatedDimension
+* Spline
+* Xline
+* Wipeout
+* Solid3d
+* SubDMesh
+* Surface
+* PlaneSurface
+* Others (autres : objet divers non listé ci-dessus)
+- `Space` = *Nom de l'espace papier*/ Current / Paper / block / Model (défaut)
+- `TrueColor`  1-255 / R,V,B
+- `Layer`  new layer (change layer)
+- `Linetype`  Line Type name
+- `LinetypeScale `  0.00 (number)
+- `Lineweight`  0.00/ByLayer/ByBlock/ByDefault
+- `Rotation`  0.00 (degre)
+- `ScaleFactor`  0.00 (degre, block only)
+- `StyleFilter `  0.00 (degre, hatch only)
