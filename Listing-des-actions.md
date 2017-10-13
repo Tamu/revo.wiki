@@ -136,35 +136,35 @@ Modifications sur les objets AutoCAD
 
 - `Filtre Calque `  le 1er paramètre est obligatoire (possibilité d'utiliser un joker avec * )
 - `Filtre Objet`    le 2ème paramètre est obligatoire ( `<` pour effacer les objets, possibilité d'utiliser un joker avec * )
-* * AlignedDimension
-* * Arc
-* * ArcDimension
-* * Attribute
-* * BlockReference
-* * Circle
-* * DBPoint
-* * DBText
-* * DiametricDimension
-* * Ellipse
-* * Hatch
-* * Helix
-* * LineAngularDimension2
-* * Line
-* * MText
-* * Polyline3d
-* * Polyline2d
-* * Polyline
-* * RadialDimension
-* * Ray
-* * RotatedDimension
-* * Spline
-* * Xline
-* * Wipeout
-* * Solid3d
-* * SubDMesh
-* * Surface
-* * PlaneSurface
-* * Others (autres : objet divers non listé ci-dessus)
+** AlignedDimension
+** Arc
+** ArcDimension
+** Attribute
+** BlockReference
+** Circle
+** DBPoint
+** DBText
+** DiametricDimension
+** Ellipse
+** Hatch
+** Helix
+** LineAngularDimension2
+** Line
+** MText
+** Polyline3d
+** Polyline2d
+** Polyline
+** RadialDimension
+** Ray
+** RotatedDimension
+** Spline
+** Xline
+** Wipeout
+** Solid3d
+** SubDMesh
+** Surface
+** PlaneSurface
+** Others (autres : objet divers non listé ci-dessus)
 - `Space` = *Nom de l'espace papier*/ Current / Paper / block / Model (défaut)
 - `TrueColor`  1-255 / R,V,B
 - `Layer`  new layer (change layer)
