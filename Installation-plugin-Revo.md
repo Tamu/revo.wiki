@@ -11,7 +11,7 @@ Sécurité : Voir ci-dessous pour l'activation de la DLL dans Windows
 
 ## Mise à jour d'une installation existante:
 1. Supprimer l'ancien dossier `C:\Users\%user%\AppData\Roaming\Revo`
-2. Télécharger l'installateur [REVO.bundle.zip le dossier Install](../raw/master/install/REVO.bundle.zip)
+2. Télécharger l'installateur [REVO.bundle.zip le dossier Install](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Tamu/revo/tree/master/install/REVO.bundle)
 3. Décompresser et remplacer le dossier Plugin D'AutoCAD :
   installation général : `C:\Program Files\Autodesk\ApplicationPlugins\REVO.bundle `
   ou installation uniquement pour l'utilisateur courant : `%appdata%\Autodesk\ApplicationPlugins\REVO.bundle`
